@@ -1,0 +1,36 @@
+{
+ "repo": "2100-malaysia-apis-for-agents-by-agentpopulation",
+ "title": "Malaysia API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 2133,
+ "unique_urls": 2133,
+ "services": 30,
+ "formats": {
+  "json": 2133
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 1123,
+  "Transport & Mobility": 539,
+  "Government & Open Data": 468,
+  "Weather & Climate": 2,
+  "Hydrology & Oceans": 1
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `MY` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Malaysia_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 2133
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
